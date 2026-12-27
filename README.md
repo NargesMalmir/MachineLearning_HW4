@@ -28,13 +28,11 @@ This repository contains the analytical report and Python implementations for **
 
 ## Repository Structure
 * `HW4.pdf` — Complete analytical solutions, mathematical proofs, dendrograms, feature selection comparisons, and segmentation visualizations.
-* `Q7_PCA_KernelPCA.ipynb` — PCA, LDA, and RBF Kernel PCA implementations on Iris and nested circles datasets *(نام دقیق فایل نوت‌بوک سوال ۷ را جایگزین کنید)*.
-* `Q8_Feature_Selection.ipynb` — Correlation filtering, MI, RFE, RFECV, L1 Lasso, and PCA on `heart.csv` *(نام دقیق فایل نوت‌بوک سوال ۸ را جایگزین کنید)*.
-* `Q9_Image_Segmentation.ipynb` — K-Means and GMM (EM) image segmentation *(نام دقیق فایل نوت‌بوک سوال ۹ را جایگزین کنید)*.
-
+* `Q7_PCA_KernelPCA.ipynb` — PCA, LDA, and RBF Kernel PCA implementations on Iris and nested circles datasets 
+* `Q8_Feature_Selection.ipynb` — Correlation filtering, MI, RFE, RFECV, L1 Lasso, and PCA on `heart.csv`
+* `Q9_Image_Segmentation.ipynb` — K-Means and GMM (EM) image segmentation 
 ## Tools & Libraries
 * **Language & Environment:** Python 3, Jupyter Notebook
 * **Libraries:** `NumPy`, `Pandas`, `scikit-learn`, `Matplotlib`
 ```[cite: 166, 167, 168, 169, 225, 226, 227]
-
-فقط در بخش `Repository Structure`، نام واقعی سه فایل `.ipynb` خودتان را جایگزین کنید.
+ 
